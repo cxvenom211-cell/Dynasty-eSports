@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="DYNASTY ESPORTS — Rise of the Dynasty. Free Fire esports organization.">
+<title>DYNASTY ESPORTS | Rise of the Dynasty</title>
+<style>
+:root{--bg:#090909;--panel:#111;--panel2:#171717;--red:#e32636;--red2:#a90f20;--white:#f5f5f5;--muted:#aaa;--line:#292929;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(var(--max),92%);margin:auto}.topline{height:4px;background:linear-gradient(90deg,#5b0711,var(--red),#ff6874)}header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:1.5px}.crest{width:43px;height:48px;display:grid;place-items:center;clip-path:polygon(50% 0,94% 16%,86% 75%,50% 100%,14% 75%,6% 16%);background:var(--red);font-weight:1000;font-size:24px;color:#fff;text-shadow:2px 2px #500}.brand small{display:block;color:var(--red);font-size:9px;letter-spacing:3px;margin-top:-4px}.links{display:flex;gap:25px;align-items:center;font-size:12px;font-weight:800;letter-spacing:1px}.links a{color:#ddd;transition:.2s}.links a:hover{color:var(--red)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;background:var(--red);color:white;border:1px solid var(--red);font-size:12px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:#fff;color:#111;border-color:#fff;transform:translateY(-2px)}.menu{display:none;background:none;border:1px solid #444;color:white;padding:8px 12px}
+.hero{min-height:650px;position:relative;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 75% 42%,rgba(195,15,37,.25),transparent 38%),linear-gradient(110deg,#080808 0%,#0d0d0d 55%,#19090c 100%)}.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(130deg,transparent 0 70px,rgba(255,255,255,.025) 71px 72px);mask-image:linear-gradient(90deg,transparent,#000)}.hero:after{content:"D";position:absolute;right:8%;top:2%;font-size:clamp(300px,48vw,650px);font-weight:1000;line-height:1;color:rgba(227,38,54,.07);font-style:italic}.hero-content{position:relative;z-index:2;padding:90px 0;max-width:700px}.eyebrow{color:var(--red);font-size:12px;font-weight:900;letter-spacing:4px;text-transform:uppercase}.hero h1{font-size:clamp(52px,9vw,112px);line-height:.88;letter-spacing:-5px;margin:22px 0 18px;font-weight:1000;text-transform:uppercase}.hero h1 span{color:var(--red);display:block}.hero p{max-width:510px;color:#bbb;font-size:16px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn.outline{background:transparent;border-color:#555}.hero-stats{display:flex;gap:40px;margin-top:58px}.stat strong{display:block;font-size:25px}.stat span{color:#888;font-size:10px;letter-spacing:2px;font-weight:800}.section{padding:90px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:34px}.kicker{font-size:10px;color:var(--red);letter-spacing:3px;font-weight:900}.section h2{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:8px 0 0;text-transform:uppercase;letter-spacing:-1.5px}.section h2 span{color:var(--red)}.section-intro{max-width:480px;color:var(--muted);font-size:14px}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.about-art{min-height:360px;background:linear-gradient(145deg,#1b1b1b,#090909);border:1px solid #333;display:grid;place-items:center;position:relative;overflow:hidden}.about-art:before{content:"";position:absolute;width:280px;height:280px;border:2px solid rgba(227,38,54,.55);transform:rotate(45deg)}.about-art:after{content:"DYNASTY";position:absolute;bottom:25px;font-size:12px;letter-spacing:8px;color:#aaa}.big-d{font-size:220px;line-height:1;font-weight:1000;color:var(--red);font-style:italic;text-shadow:10px 10px 0 #3b080e;z-index:1}.about-copy p{color:#aaa}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.value{border-left:2px solid var(--red);padding:8px 12px;background:#111}.value b{display:block;font-size:12px}.value small{color:#888;font-size:10px}
+.roster{background:#0d0d0d}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.player{background:var(--panel);border:1px solid var(--line);position:relative;overflow:hidden;transition:.25s}.player:hover{transform:translateY(-6px);border-color:var(--red)}.player-art{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 80%,rgba(227,38,54,.35),transparent 55%),linear-gradient(145deg,#242424,#101010);position:relative}.player-art:after{content:"";position:absolute;inset:15px;border:1px solid rgba(255,255,255,.08)}.player-art span{font-size:85px;font-weight:1000;color:#ddd;text-shadow:4px 4px #8d101e}.player-info{padding:18px}.role{font-size:9px;color:var(--red);letter-spacing:2px;font-weight:900}.player h3{margin:4px 0;font-size:21px}.player p{margin:0;color:#888;font-size:12px}.placeholder-note{font-size:11px;color:#777;margin-top:18px}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.feature{padding:26px;background:linear-gradient(130deg,#171717,#101010);border:1px solid var(--line);min-height:190px;position:relative}.feature .number{font-size:12px;color:var(--red);font-weight:900;letter-spacing:2px}.feature h3{font-size:23px;margin:12px 0 6px;text-transform:uppercase}.feature p{color:#999;font-size:13px;max-width:440px}.feature em{position:absolute;right:20px;bottom:10px;font-style:normal;font-size:60px;font-weight:1000;color:rgba(227,38,54,.13)}
+.join{background:linear-gradient(110deg,#21070b,#0b0b0b 65%);border-top:1px solid #451018;border-bottom:1px solid #451018}.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.join p{color:#bbb;max-width:500px}.contact-box{background:#101010;border:1px solid #3a2024;padding:25px}.contact-box label{display:block;font-size:11px;color:#aaa;margin:12px 0 5px}.contact-box input,.contact-box textarea,.contact-box select{width:100%;background:#080808;border:1px solid #333;color:#fff;padding:12px;outline:none}.contact-box input:focus,.contact-box textarea:focus{border-color:var(--red)}.contact-box textarea{min-height:90px;resize:vertical}.contact-box .btn{width:100%;margin-top:15px}.form-hint{font-size:10px;color:#777;margin-top:10px}
+footer{padding:35px 0;background:#060606;border-top:1px solid var(--line)}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px}.copyright{font-size:11px;color:#777}.socials{display:flex;gap:18px;font-size:11px;font-weight:800;color:#bbb}.socials a:hover{color:var(--red)}.mobile-only{display:none}
+@media(max-width:850px){.links{gap:14px}.links a{font-size:10px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid,.join-grid{grid-template-columns:1fr}.about-art{min-height:280px}.big-d{font-size:170px}}
+@media(max-width:620px){.nav{height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 4%;background:#090909;border-bottom:1px solid #333;flex-direction:column;align-items:flex-start}.links.open{display:flex}.nav-cta{display:none}.hero{min-height:600px}.hero h1{letter-spacing:-3px}.hero-stats{gap:22px}.stat strong{font-size:20px}.section{padding:65px 0}.section-head{display:block}.section-intro{margin-top:15px}.cards{gap:10px}.player-art{height:145px}.player-info{padding:13px}.player h3{font-size:17px}.feature-grid{grid-template-columns:1fr}.values{grid-template-columns:1fr}.footer-row{align-items:flex-start;flex-direction:column}.big-d{font-size:140px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Dynasty Esports home"><span class="crest">D</span><span>DYNASTY<small>ESPORTS</small></span></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav class="links" id="navLinks"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#roster">ROSTER</a><a href="#events">TOURNAMENTS</a><a href="#join">JOIN US</a></nav>
+    <a class="nav-cta" href="#join">JOIN THE DYNASTY ↗</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content">
+  <div class="eyebrow">BANGLADESH • FREE FIRE ESPORTS</div>
+  <h1>RISE OF THE <span>DYNASTY.</span></h1>
+  <p>Built on discipline. Driven by competition. United by one name. We are DYNASTY ESPORTS — ready to make our mark in the Free Fire arena.</p>
+  <div class="hero-actions"><a class="btn" href="#roster">MEET THE ROSTER</a><a class="btn outline" href="#about">OUR STORY</a></div>
+  <div class="hero-stats"><div class="stat"><strong>01</strong><span>ONE DYNASTY</span></div><div class="stat"><strong>FF</strong><span>OUR BATTLEGROUND</span></div><div class="stat"><strong>∞</strong><span>THE AMBITION</span></div></div>
+</div></section>
+<section class="section" id="about"><div class="wrap about-grid">
+  <div class="about-art"><div class="big-d">D</div></div>
+  <div class="about-copy"><div class="kicker">WHO WE ARE</div><h2>MORE THAN A <span>TEAM.</span></h2>
+    <p>DYNASTY ESPORTS is a Free Fire esports organization built around teamwork, consistency and the hunger to improve. Every match is a chance to learn, compete and represent the Dynasty name.</p>
+    <p>Our goal is simple: build a strong roster, compete with respect and create a legacy one tournament at a time.</p>
+    <div class="values"><div class="value"><b>DISCIPLINE</b><small>Practice with purpose</small></div><div class="value"><b>UNITY</b><small>Win as one</small></div><div class="value"><b>AMBITION</b><small>Keep rising</small></div></div>
+  </div>
+</div></section>
+<section class="section roster" id="roster"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">THE COMPETITORS</div><h2>MEET THE <span>ROSTER.</span></h2></div><p class="section-intro">The names behind the Dynasty. Add your official player names, in-game IDs and roles to complete these roster cards.</p></div>
+  <div class="cards">
+    <article class="player"><div class="player-art"><span>01</span></div><div class="player-info"><div class="role">CAPTAIN / IGL</div><h3>PLAYER ONE</h3><p>In-game name: Add name</p></div></article>
+    <article class="player"><div class="player-art"><span>02</span></div><div class="player-info"><div class="role">RUSHER</div><h3>PLAYER TWO</h3><p>In-game name: Add name</p></div></article>
+    <article class="player"><div class="player-art"><span>03</span></div><div class="player-info"><div class="role">SUPPORT</div><h3>PLAYER THREE</h3><p>In-game name: Add name</p></div></article>
+    <article class="player"><div class="player-art"><span>04</span></div><div class="player-info"><div class="role">SNIPER / FLEX</div><h3>PLAYER FOUR</h3><p>In-game name: Add name</p></div></article>
+  </div>
+  <p class="placeholder-note">Roster template — replace the sample player labels with your confirmed team lineup.</p>
+</div></section>
+<section class="section" id="events"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">THE ROAD AHEAD</div><h2>COMPETE. <span>CONQUER.</span></h2></div><p class="section-intro">Follow our competitive journey. Tournament names, dates and results will be posted here when officially confirmed.</p></div>
+  <div class="feature-grid">
+    <article class="feature"><div class="number">01 / UPCOMING</div><h3>Next Tournament</h3><p>Announcement coming soon. Check back for the next confirmed Dynasty match or tournament appearance.</p><em>01</em></article>
+    <article class="feature"><div class="number">02 / RESULTS</div><h3>Match Results</h3><p>Official placements and match highlights will be added here after each competition.</p><em>02</em></article>
+  </div>
+</div></section>
+<section class="section join" id="join"><div class="wrap join-grid">
+  <div><div class="kicker">YOUR NEXT CHAPTER</div><h2>READY TO JOIN THE <span>DYNASTY?</span></h2><p>Think you have what it takes? Send your player details and a short introduction to the team. Recruitment is subject to team review and available slots.</p><p><strong>Play smart. Stay respectful. Rise together.</strong></p></div>
+  <form class="contact-box" id="joinForm"><h3 style="margin:0;text-transform:uppercase">PLAYER APPLICATION</h3>
+    <label for="playerName">Your name</label><input id="playerName" name="playerName" required placeholder="Enter your name">
+    <label for="ign">Free Fire in-game name</label><input id="ign" name="ign" required placeholder="Your IGN">
+    <label for="uid">Player UID (optional)</label><input id="uid" name="uid" placeholder="Your Free Fire UID">
+    <label for="role">Preferred role</label><select id="role" name="role"><option>Rusher</option><option>Support</option><option>Sniper</option><option>IGL / Captain</option><option>Flex</option></select>
+    <label for="message">Tell us about yourself</label><textarea id="message" name="message" placeholder="Experience, availability, achievements..."></textarea>
+    <button class="btn" type="submit">PREPARE APPLICATION ↗</button>
+    <div class="form-hint">This demo prepares a message in your email app. Connect your official team email or form service before publishing.</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap footer-row">
+  <a class="brand" href="#home"><span class="crest">D</span><span>DYNASTY<small>ESPORTS</small></span></a>
+  <div class="copyright">© <span id="year"></span> DYNASTY ESPORTS. ALL RIGHTS RESERVED.<br>Free Fire is a trademark of its respective owner. This is an independent fan/team website.</div>
+  <div class="socials"><a href="#join">CONTACT</a><a href="#home">BACK TO TOP ↑</a></div>
+</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('joinForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(e.currentTarget);
+  const body=`Player name: ${d.get('playerName')}%0D%0AIGN: ${d.get('ign')}%0D%0AUID: ${d.get('uid')||'Not provided'}%0D%0ARole: ${d.get('role')}%0D%0AAbout: ${d.get('message')||'Not provided'}`;
+  window.location.href=`mailto:?subject=${encodeURIComponent('DYNASTY ESPORTS — Player Application')}&body=${body}`;
+});
+</script>
+</body>
+</html>
